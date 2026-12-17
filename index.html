@@ -1,68 +1,351 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="black-gold">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#090909">
+
+    <meta name="description" content="Connect with me through my premium digital business card.">
+
     <title>My Digital Business Card</title>
-    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GSAP -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+
+    <!-- JavaScript -->
+    <script defer src="script.js"></script>
 </head>
+
 <body>
 
-    <main class="card">
-        <div class="top-label">DIGITAL BUSINESS CARD</div>
+    <!-- Animated Background -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
 
-        <div class="profile-image">
-            <img src="profile.png" alt="Profile photo">
-        </div>
+    <div class="particles" id="particles"></div>
 
-        <h1 id="name">Your Name</h1>
-        <p id="job">Your Professional Title</p>
+    <main class="page-container">
 
-        <p id="bio">
-            Welcome to my digital space. Let's connect and create opportunities together.
-        </p>
+        <!-- Header -->
+        <header class="site-header">
 
-        <div class="buttons">
-            <a id="whatsapp" class="btn whatsapp" href="#" target="_blank">
-                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            <a href="#" class="brand">
+                <span class="brand-symbol">N</span>
+
+                <span class="brand-text">
+                    DIGITAL
+                    <small>IDENTITY</small>
+                </span>
             </a>
 
-            <a id="phone" class="btn" href="#">
-                <i class="fa-solid fa-phone"></i> Call Me
-            </a>
+            <div class="live-status">
+                <span class="status-dot"></span>
+                DIGITAL BUSINESS CARD
+            </div>
 
-            <a id="email" class="btn" href="#">
-                <i class="fa-solid fa-envelope"></i> Email
-            </a>
+        </header>
 
-            <button class="btn" onclick="saveContact()">
-                <i class="fa-solid fa-address-card"></i> Save Contact
-            </button>
-        </div>
 
-        <div class="social-links">
-            <a id="instagram" href="#" target="_blank">
-                <i class="fa-brands fa-instagram"></i>
-            </a>
+        <!-- Introduction -->
+        <section class="intro">
 
-            <a id="linkedin" href="#" target="_blank">
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
+            <span class="eyebrow">
+                <span class="eyebrow-line"></span>
+                YOUR DIGITAL PRESENCE
+            </span>
 
-            <a id="facebook" href="#" target="_blank">
-                <i class="fa-brands fa-facebook"></i>
-            </a>
-       
-        </div>
+            <h2>
+                One tap.
+                <em>One connection.</em>
+            </h2>
 
-        <footer>
-            TAP • CONNECT • KEEP IN TOUCH
+            <p>Everything you need to know, all in one place.</p>
+
+        </section>
+
+
+        <!-- Business Card -->
+        <section class="card-wrapper">
+
+            <article class="card" id="profileCard">
+
+                <div class="card-glow"></div>
+
+                <!-- Card Header -->
+                <div class="card-top">
+
+                    <div class="top-label">
+                        <i class="fa-solid fa-fingerprint"></i>
+                        DIGITAL BUSINESS CARD
+                    </div>
+
+                    <span class="card-number">Nº 001</span>
+
+                </div>
+
+
+                <!-- Profile -->
+                <div class="profile-section">
+
+                    <div class="profile-image">
+
+                        <div class="image-ring"></div>
+
+                        <img
+                            src="profile.png"
+                            alt="Profile photo"
+                            loading="eager"
+                        >
+
+                        <span class="profile-status"></span>
+
+                    </div>
+
+
+                    <div class="profile-information">
+
+                        <span class="profile-caption">
+                            CREATIVE PROFESSIONAL
+                        </span>
+
+                        <!-- Original ID preserved -->
+                        <h1 id="name">Your Name</h1>
+
+                        <!-- Original ID preserved -->
+                        <p id="job">Your Professional Title</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Original Bio ID preserved -->
+                <p id="bio">
+                    Welcome to my digital space. Let's connect and create opportunities together.
+                </p>
+
+
+                <div class="card-divider">
+                    <span></span>
+                    <i class="fa-solid fa-star"></i>
+                    <span></span>
+                </div>
+
+
+                <!-- Contact Buttons -->
+                <div class="buttons">
+
+                    <!-- Original WhatsApp ID preserved -->
+                    <a
+                        id="whatsapp"
+                        class="btn whatsapp magnetic"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square button-arrow"></i>
+                    </a>
+
+
+                    <!-- Original Phone ID preserved -->
+                    <a
+                        id="phone"
+                        class="btn magnetic"
+                        href="#"
+                    >
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Call Me</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square button-arrow"></i>
+                    </a>
+
+
+                    <!-- Original Email ID preserved -->
+                    <a
+                        id="email"
+                        class="btn magnetic"
+                        href="#"
+                    >
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Email</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square button-arrow"></i>
+                    </a>
+
+
+                    <!-- Original saveContact() preserved -->
+                    <button
+                        class="btn save-contact magnetic"
+                        type="button"
+                        onclick="saveContact()"
+                    >
+                        <i class="fa-solid fa-address-card"></i>
+                        <span>Save Contact</span>
+                        <i class="fa-solid fa-download button-arrow"></i>
+                    </button>
+
+                </div>
+
+
+                <!-- Social Media -->
+                <div class="social-section">
+
+                    <p class="social-label">LET'S CONNECT ELSEWHERE</p>
+
+                    <div class="social-links">
+
+                        <!-- Original Instagram ID preserved -->
+                        <a
+                            id="instagram"
+                            href="#"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                        >
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+
+                        <!-- Original LinkedIn ID preserved -->
+                        <a
+                            id="linkedin"
+                            href="#"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                        >
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+
+                        <!-- Original Facebook ID preserved -->
+                        <a
+                            id="facebook"
+                            href="#"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                        >
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Card Footer -->
+                <footer class="card-footer">
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        CONNECT ANYWHERE
+                    </span>
+
+                    <span class="footer-symbol">✳</span>
+
+                </footer>
+
+            </article>
+
+            <p class="card-caption">
+                <span class="caption-dot"></span>
+                TAP · CONNECT · KEEP IN TOUCH
+            </p>
+
+        </section>
+
+
+        <!-- Theme Selector -->
+        <section class="theme-section">
+
+            <div class="theme-heading">
+
+                <div>
+                    <span class="eyebrow">PERSONALIZE YOUR EXPERIENCE</span>
+                    <h2>Choose your <em>style.</em></h2>
+                </div>
+
+                <span class="theme-count">08 THEMES</span>
+
+            </div>
+
+
+            <div class="theme-selector">
+
+                <button class="theme-option is-active" type="button" data-theme="black-gold" aria-label="Black and Gold">
+                    <span class="theme-swatch swatch-black-gold"></span>
+                    <span>Black & Gold</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="beige-bordeaux" aria-label="Beige and Bordeaux">
+                    <span class="theme-swatch swatch-beige-bordeaux"></span>
+                    <span>Beige & Bordeaux</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="black-silver" aria-label="Black and Silver">
+                    <span class="theme-swatch swatch-black-silver"></span>
+                    <span>Black & Silver</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="ivory-olive" aria-label="Ivory and Olive">
+                    <span class="theme-swatch swatch-ivory-olive"></span>
+                    <span>Ivory & Olive</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="navy-blue" aria-label="Navy and Electric Blue">
+                    <span class="theme-swatch swatch-navy-blue"></span>
+                    <span>Navy & Blue</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="white-emerald" aria-label="White and Emerald">
+                    <span class="theme-swatch swatch-white-emerald"></span>
+                    <span>White & Emerald</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="charcoal-copper" aria-label="Charcoal and Copper">
+                    <span class="theme-swatch swatch-charcoal-copper"></span>
+                    <span>Charcoal & Copper</span>
+                </button>
+
+                <button class="theme-option" type="button" data-theme="midnight-lavender" aria-label="Midnight and Lavender">
+                    <span class="theme-swatch swatch-midnight-lavender"></span>
+                    <span>Midnight & Lavender</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Main Footer -->
+        <footer class="site-footer">
+
+            <span>© 2026 DIGITAL IDENTITY</span>
+
+            <span>DESIGNED TO CONNECT <i>✳</i></span>
+
         </footer>
+
     </main>
 
-    <script src="script.js"></script>
+
+    <!-- Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
 </body>
 </html>
